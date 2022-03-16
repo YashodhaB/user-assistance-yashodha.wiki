@@ -14,6 +14,8 @@ Here you can find a set of example pages. You can use them as guidance on how to
 
 To make your work easier, there are several templates that represent the different information types you can use to write your software documentation. When writing your pages, make sure you keep the different types of information clearly separated. This means that you use:
 
+| Information Type | Description |
+--- | --- | ---
 
 ## Concept
 
